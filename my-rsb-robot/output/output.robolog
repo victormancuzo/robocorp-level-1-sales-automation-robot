@@ -1,0 +1,67 @@
+V 0.0.4
+T 2025-11-15T11:26:35.841+00:00
+ID 1|f1fc1b72-c215-11f0-a17f-e25e20d218a8
+I "sys.platform=darwin"
+I "python=3.12.11 | packaged by conda-forge | (main, Jun  4 2025, 14:38:53) [Clang 18.1.8 ]"
+M a:"tasks.py"
+SR a|0.004
+M c:"Collect tasks"
+M d:"setup"
+M e:""
+P b:c|d|e|e|0
+ST b|0.004
+M f:"regular"
+M g:"\nCollecting tasks from: tasks.py\n"
+C f|g|0.004
+M h:"stderr"
+M i:"2025-11-15 08:26:36,439 - RPA.core.certificates - INFO - Truststore not in use, HTTPS traffic validated against `certifi` package. (requires Python 3.10.12 and 'pip' 23.2.1 at minimum)\n"
+C h|i|0.598
+M j:"PASS"
+ET j|e|1.325
+M l:"robot_spare_bin_python"
+M m:"tasks"
+M n:"/Users/victormancuzo/Desktop/Dev/Python/github/my-rsb-robot/tasks.py"
+M o:"\n    Insere os dados de vendas da semana e exporta-os em PDF.\n    "
+P k:l|m|n|o|9
+ST k|1.325
+M p:"======================= "
+C f|p|1.325
+M q:"Running: "
+C f|q|1.325
+M r:"task_name"
+C r|l|1.325
+M s:" ========================\n"
+C f|s|1.325
+M t:"METHOD"
+SE k|t|1.326
+M v:"configure"
+M w:"robocorp.browser"
+M x:"/Users/Shared/sema4ai/ht/4ec351c_c5e81ff_c9a9e68f/lib/python3.12/site-packages/robocorp/browser/__init__.py"
+P u:v|w|x|e|25
+SE u|t|1.327
+M y:"kwargs"
+M z:"dict"
+M A:"{'slowmo': 2000}"
+EA y|z|A
+EE t|j|1.328
+M C:"abrir_site_intranet"
+P B:C|m|n|e|25
+SE B|t|2.798
+M E:"goto"
+P D:E|w|x|e|223
+SE D|t|2.799
+M F:"url"
+M G:"str"
+M H:"'https://robotsparebinindustries.com/'"
+EA F|G|H
+M I:"Playwright browsers path: /Users/victormancuzo/.robocorp/playwright)"
+M K:"playwright"
+M L:"/Users/Shared/sema4ai/ht/4ec351c_c5e81ff_c9a9e68f/lib/python3.12/site-packages/robocorp/browser/_context.py"
+P J:K|w|L|e|62
+L D|I|J|62|2.808
+P M:E|w|x|e|240
+M N:"Page"
+M O:"<Page url='https://robotsparebinindustries.com/'>"
+R M|N|O|7.361
+EE t|j|7.362
+EE t|j|7.362
